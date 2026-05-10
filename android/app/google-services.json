@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "923008882587",
+    "project_id": "diagfleet-3f2a8",
+    "storage_bucket": "diagfleet-3f2a8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:923008882587:android:f636398a8aa6000a23333e",
+        "android_client_info": {
+          "package_name": "com.example.diagfleet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAK_vVvR3IHHpToQy2Sw00v811chZcGncs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:923008882587:android:a25ec3ab6d3fe97e23333e",
+        "android_client_info": {
+          "package_name": "com.example.diagfleet_app_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAK_vVvR3IHHpToQy2Sw00v811chZcGncs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
